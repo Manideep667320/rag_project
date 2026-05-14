@@ -18,7 +18,7 @@ dist/
 build/
 *.whl
 
-# Environment variables (keep .env.example if you have one)
+# Environment variables
 .env
 *.env
 
@@ -30,8 +30,11 @@ Thumbs.db
 .vscode/
 .idea/
 
-# ChromaDB / vector index (regenerate with ingest)
+# ChromaDB / vector index (regenerate with: python -m src.ingest)
 data/index/
+
+# Embeddings cache (regenerate with: python -m src.embed)
+embeddings/
 
 # Temp files
 commit_msg.txt
