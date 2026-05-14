@@ -1,0 +1,39 @@
+# Python virtual environment
+venv/
+.venv/
+env/
+.env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.pyc
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Environment variables (keep .env.example if you have one)
+.env
+*.env
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# ChromaDB / vector index (regenerate with ingest)
+data/index/
+
+# Temp files
+commit_msg.txt
+*.dll
+*.tmp

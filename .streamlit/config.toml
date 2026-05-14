@@ -1,0 +1,4 @@
+[server]
+fileWatcherType = "none"
+runOnSave = false
+folderWatchBlacklist = ["venv", ".venv", "env", "site-packages", "torch"]
